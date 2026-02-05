@@ -1,0 +1,5 @@
+fastapi[standard]==0.113.0
+python-dotenv>=0.21.0
+openai>=1.64.0
+PyPDF2
+openai-agents

@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+    <title>Document Summary</title>
+</head>
+<body>
+    <h1>Provide Document Link</h1>
+    <form action="/download-pdf/" method="post">
+        <input type="text" name="url" required placeholder="Enter PDF URL">
+        <button type="submit">find</button>
+    </form>
+    {% if summary %}
+        <h2>Document Summary:</h2>
+        <p>{{ summary }}</p>
+    {% else %}
+        <h3>Waiting...</h3>
+    {% endif %}
+</body>
+</html>
